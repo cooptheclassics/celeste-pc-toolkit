@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "celeste-pc-toolkit",
+  "name": "Celeste Co-op Kit",
+  "system": "PC",
+  "edition": "USA v1.0",
+  "mode": "2-8 players climb together",
+  "requirements": "Celeste USA v1.0 ROM, PC emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/celeste-pc-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
